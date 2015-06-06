@@ -1,7 +1,3 @@
-Bienvenue sur le Wiki
-Rules
-
-
 # Rules
 ## Qu'est-ce que WarTank
 Wartank est un jeu de plateforme dérivé de la bataille navale. Pour gagner, vous devez simplement détruire tous les tanks de vos ennemis. Seulement, vous êtes tous aveugles. Vous ne savez pas où tirez. Ce n'est qu'en tatonnant que vous pourrez toucher vos cibles et révéler le terrain. Mais attention, contrairement à la bataille navale où les bateaux ne bougent pas, les tanks, eux, le peuvent. Sur le plateau de jeu, les éléments de décors comme les gros bâtiments, les nuages, les rochers peuvent être vos alliés comme vos ennemis. 
