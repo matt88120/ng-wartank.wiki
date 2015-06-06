@@ -1,4 +1,6 @@
 Bienvenue sur le Wiki
+Rules
+
 
 # Rules
 ## Qu'est-ce que WarTank
