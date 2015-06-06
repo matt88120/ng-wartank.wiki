@@ -5,23 +5,23 @@ Bienvenue sur le Wiki
 # Routes
 * Home 
 * Account
-** Account/Login
-** Account/SignIn
-** Account/logOut
-** Account/manage/:id
-** Account/orders/
-*** Account/order/:id
-*** Account/order/:id/invoice
+* -- Account/Login
+* -- Account/SignIn
+* -- Account/logOut
+* -- Account/manage/:id
+* -- Account/orders/
+* ---- Account/order/:id
+* ------ Account/order/:id/invoice
 * Game
-** Game/Manage/:id
-** Game/Invite/:Friend
-** Game/Invite/:Anonymous
-** Game/Cancel/:id
-** Game/Create
-** Game/play/:id
+* -- Game/Manage/:id
+* -- Game/Invite/:Friend
+* -- Game/Invite/:Anonymous
+* -- Game/Cancel/:id
+* -- Game/Create
+* -- Game/play/:id
 * Shop
-** Shop/Cart
-** Shop/Buy
+* -- Shop/Cart
+* -- Shop/Buy
 * Rules
 * Contact
 * Roadmap
