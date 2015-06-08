@@ -29,11 +29,12 @@ Chaque partie gagnée et chaque tank détruit vous rapporte des points. Serez-vo
 * ------ Account/order/:id/invoice
 * Game
 * -- Game/Manage/:id
-* -- Game/Invite/:Friend
-* -- Game/Invite/:Anonymous
+* -- Game/Invite/:idUser
 * -- Game/Cancel/:id
 * -- Game/Create
 * -- Game/play/:id
+* -- Game/join/:idparty
+* -- Game/join/search/
 * Shop
 * -- Shop/Cart
 * -- Shop/Buy
